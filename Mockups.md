@@ -5,3 +5,9 @@ First view visible after opening the app.
 * Items are ordered by the shortest distance.
 
 ![first_page.png](https://github.com/Kayeeec/NoFuzzMenu/blob/master/wiki/first_page.png)
+
+## Color scheme
+
+#dddfd4, #fae596, #3rb0ac, #173e43
+
+[![](https://github.com/Kayeeec/NoFuzzMenu/blob/master/wiki/small_color_scheme.png)](https://github.com/Kayeeec/NoFuzzMenu/blob/master/wiki/color_scheme.png)
