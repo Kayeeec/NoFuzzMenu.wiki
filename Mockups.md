@@ -7,11 +7,16 @@ First view visible after opening the app.
 ![first_page.png](https://github.com/Kayeeec/NoFuzzMenu/blob/master/wiki/first_page.png)
 
 
+## Quick Settings
+
+Accessible by clicking the radius-location title.
+
+![quick_settings.png](https://github.com/Kayeeec/NoFuzzMenu/blob/master/wiki/quick_settings.png)
 
 
 ## Settings
 
-Accessible by clicking the radius-location title.
+Accessible from the menu.
 
 ![settings.png](https://github.com/Kayeeec/NoFuzzMenu/blob/master/wiki/settings.png)
 
