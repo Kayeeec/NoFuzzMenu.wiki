@@ -15,7 +15,7 @@ Basic functionality, which should be finished for this school project.
     - [ ] the app should check for internet access and request it from the user if needed 
         * *dialogue where the user allows it to turn on wifi/data or redirect the user to settings?*
     - [ ] the app should check for location access (GPS) and turn it on if needed *(dialogue?)*
-
+- [ ] the app should use at least one API to fetch the daily menu data, it should be easy to add additional APIs
 # Nice to have
 
 Additional functionality. Only implemented in case there is time.
