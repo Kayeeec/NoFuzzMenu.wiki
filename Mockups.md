@@ -1,4 +1,4 @@
-# Main Activity
+## Main Activity
 First view visible after opening the app. 
 
 * Sliding from top to bottom triggers the search - refresh.
