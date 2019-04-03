@@ -25,6 +25,6 @@ Accessible from the menu.
 
 ## Color scheme
 
-#dddfd4, #fae596, #3rb0ac, #173e43
+#dddfd4, #fae596, #3fb0ac, #173e43
 
 [![](https://github.com/Kayeeec/NoFuzzMenu/blob/master/wiki/small_color_scheme.png)](https://github.com/Kayeeec/NoFuzzMenu/blob/master/wiki/color_scheme.png)
