@@ -23,6 +23,9 @@ Additional functionality. Only implemented in case there is time.
 - [ ] user can save favourite locations
 - [ ] user can save often used searches  (location + radius combinations)
 - [ ] user can share chosen restaurant and its menu via messaging apps
-- [ ] user can search for menu on a future date (in that week)
+- [ ] user can search for the menu on a future date (in that week)
 
+### App
+- [ ] **database** could be used to minimise the need for using wifi/data, but it depends on how the API can be used
+    * e.g.: user could open the app several times a day with the same settings (radius, location), if the app saved the search result into a database, additional search would not be needed
 
