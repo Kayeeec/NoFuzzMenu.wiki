@@ -13,6 +13,14 @@ Accessible by clicking the radius-location title.
 
 ![quick_settings.png](https://github.com/Kayeeec/NoFuzzMenu/blob/master/wiki/quick_settings.png)
 
+
+
+## Settings
+
+Accessible by clicking the radius-location title.
+
+![settings.png](https://github.com/Kayeeec/NoFuzzMenu/blob/master/wiki/settings.png)
+
 ## Color scheme
 
 #dddfd4, #fae596, #3rb0ac, #173e43
