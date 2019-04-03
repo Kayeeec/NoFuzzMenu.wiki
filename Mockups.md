@@ -1,4 +1,4 @@
-## Main Activity
+## Main Page
 First view visible after opening the app. 
 
 * Sliding from top to bottom triggers the search - refresh.
@@ -6,6 +6,9 @@ First view visible after opening the app.
 
 ![first_page.png](https://github.com/Kayeeec/NoFuzzMenu/blob/master/wiki/first_page.png)
 
+### Menu
+
+![first_page_menu.png](https://github.com/Kayeeec/NoFuzzMenu/blob/master/wiki/first_page_menu.png)
 
 ## Quick Settings
 
