@@ -4,9 +4,10 @@ Basic functionality, which should be finished for this school project.
 ### User stories
 - [ ] after opening the app user should see a list of restaurants with their menu for that day 
     - [ ] the information should be obtained with default or previous range and current location
+    - [ ] the user can visit the web page of the restaurant from the list
 - [ ] user can easily change the radius the restaurants are within, 
     - [ ] this radius is preserved and used the next time the app is opened
-- [ ] user can manually set the location
+- [ ] user can manually set the location 
 - [ ] user can manually trigger the menu search *(refresh)*
 
 ### App
@@ -16,6 +17,7 @@ Basic functionality, which should be finished for this school project.
         * *dialogue where the user allows it to turn on wifi/data or redirect the user to settings?*
     - [ ] the app should check for location access (GPS) and turn it on if needed *(dialogue?)*
 - [ ] the app should use at least one API to fetch the daily menu data, it should be easy to add additional APIs
+    - should also filter by location and show restaurant address if possible
 # Nice to have
 
 Additional functionality. Only implemented in case there is time.
